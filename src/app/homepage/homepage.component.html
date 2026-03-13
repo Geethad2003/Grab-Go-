@@ -1,0 +1,156 @@
+<!-- Navbar -->
+ <div class=" md:block">
+<nav class="bg-white w-full h-20 hidden  md:h-32 md:flex items-center justify-between px-4 md:px-8">
+  <img src="assets/logo.png" alt="logo" class="h-14 w-20 md:h-28 md:w-40" />
+
+  <!-- Icons (Visible on all screen sizes) -->
+  <div class="flex flex-wrap gap-1 items-center">
+    <!-- Reusable Button -->
+    <button
+      class="group flex items-center gap-2 px-2 py-1 md:px-4 md:py-2 rounded-xl bg-white hover:bg-red-600 transition">
+      <img src="assets/home red.png" alt="Home"
+        class="h-5 w-5 md:h-6 md:w-6 group-hover:hidden transition duration-300 group-hover:scale-110" />
+      <img src="assets/home white.png" alt="Home"
+        class="h-5 w-5 md:h-6 md:w-6 hidden group-hover:block transition duration-300 group-hover:scale-110" />
+      <span
+        class="text-red-600 group-hover:text-white text-sm md:text-base font-medium transition duration-300 group-hover:scale-110">Home</span>
+    </button>
+
+    <!-- Repeat for other buttons -->
+    <button
+      class="group flex items-center gap-2 px-2 py-1 md:px-4 md:py-2 rounded-xl hover:bg-red-600 transition">
+      <img src="assets/search red.png" alt="Search"
+        class="h-5 w-5 md:h-6 md:w-6 group-hover:hidden transition duration-300 group-hover:scale-110" />
+      <img src="assets/search white.png" alt="Search"
+        class="h-5 w-5 md:h-6 md:w-6 hidden group-hover:block transition duration-300 group-hover:scale-110" />
+      <span
+        class="text-red-600 group-hover:text-white text-sm md:text-base font-medium transition duration-300 group-hover:scale-110">Search</span>
+    </button>
+
+    <button
+      class="group flex items-center gap-2 px-2 py-1 md:px-4 md:py-2 rounded-xl hover:bg-red-600 transition">
+      <img src="assets/cart red.png" alt="Cart"
+        class="h-5 w-5 md:h-6 md:w-6 group-hover:hidden transition duration-300 group-hover:scale-110" />
+      <img src="assets/cart white.png" alt="Cart"
+        class="h-5 w-5 md:h-6 md:w-6 hidden group-hover:block transition duration-300 group-hover:scale-110" />
+      <span
+        class="text-red-600 group-hover:text-white text-sm md:text-base font-medium transition duration-300 group-hover:scale-110">Cart</span>
+    </button>
+
+    <button
+      class="group flex items-center gap-2 px-2 py-1 md:px-4 md:py-2 rounded-xl hover:bg-red-600 transition">
+      <img src="assets/question red.png" alt="Help"
+        class="h-5 w-5 md:h-6 md:w-6 group-hover:hidden transition duration-300 group-hover:scale-110" />
+      <img src="assets/question white.png" alt="Help"
+        class="h-5 w-5 md:h-6 md:w-6 hidden group-hover:block transition duration-300 group-hover:scale-110" />
+      <span
+        class="text-red-600 group-hover:text-white text-sm md:text-base font-medium transition duration-300 group-hover:scale-110">Help</span>
+    </button>
+
+    <button
+      class="group flex items-center gap-2 px-2 py-1 md:px-4 md:py-2 rounded-xl hover:bg-red-600 transition">
+      <img src="assets/settings red.png" alt="Settings"
+        class="h-5 w-5 md:h-6 md:w-6 group-hover:hidden transition duration-300 group-hover:scale-110" />
+      <img src="assets/settings white.png" alt="Settings"
+        class="h-5 w-5 md:h-6 md:w-6 hidden group-hover:block transition duration-300 group-hover:scale-110" />
+      <span
+        class="text-red-600 group-hover:text-white text-sm md:text-base font-medium transition duration-300 group-hover:scale-110">Settings</span>
+    </button>
+  </div>
+</nav>
+<div class="md:hidden">
+   <img src="assets/logo.png" alt="logo" class="h-[104px] w-[144px] md:h-[104px] md:w-[144px]" />
+</div>
+
+<!-- Heading -->
+ <div class="text-center mt-10 md:mt-16 px-4">
+  <h1 class="text-4xl md:text-7xl font-extrabold text-red-600">Welcome,<span th:text="${name}"></span></h1>
+</div>
+<div class="text-center mt-10 md:mt-16 px-4">
+  <h2 class="text-3xl md:text-6xl font-extrabold text-red-600">Pick what you need</h2>
+</div>
+
+<!-- Category Cards -->
+<div class="flex justify-center items-center gap-6 mt-12 flex-wrap px-4">
+
+  <!-- Snacks Card -->
+  <div
+    class="relative w-full sm:w-[350px] md:w-[500px] h-[400px] rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition-all duration-300 cursor-pointer bg-cover bg-center"
+    style="background-image: url('/assets/Card design - 2.svg')">
+
+    <!-- Girl Image (centered, smaller) -->
+    <div class="flex justify-center items-center pt-8">
+      <img src="/assets/Home page girl (1).svg" alt="Snacks"
+        class="w-[160px] sm:w-[180px] md:w-[200px] object-contain z-10" />
+    </div>
+
+    <!-- Snacks Text (well spaced below image) -->
+    <div class="absolute bottom-3 sm:bottom-5 md:bottom-6 left-1/2 transform -translate-x-1/2 z-20">
+      <h2 class="text-white text-2xl sm:text-3xl font-bold">
+        Snacks
+      </h2>
+    </div>
+  </div>
+
+  <!-- Stationery Card -->
+  <div
+    class="relative w-full sm:w-[350px] md:w-[500px] h-[400px] rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition-all duration-300 cursor-pointer bg-cover bg-center"
+    style="background-image: url('/assets/Card design - 2.svg')">
+
+    <!-- Boy Image (slightly bigger) -->
+    <div class="flex justify-center items-center pt-8">
+      <img src="/assets/Home page boy.svg" alt="Stationery"
+        class="w-[220px] sm:w-[240px] md:w-[260px] object-contain z-10" />
+    </div>
+
+    <!-- Stationery Text (nicely spaced below image) -->
+    <div class="absolute bottom-3 sm:bottom-5 md:bottom-6 left-1/2 transform -translate-x-1/2 z-20">
+      <h2 class="text-white text-2xl sm:text-3xl font-bold">
+        Stationery
+      </h2>
+    </div>
+  </div>
+  <!-- Bottom Navbar: visible only on small screens -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t-2 border-red-100 shadow-md z-50">
+  <div class="flex justify-around items-center py-2">
+    
+
+      <button
+        class="group flex flex-col items-center text-xs transform transition-transform duration-300 hover:scale-110">
+        <img src="assets/home red.png" alt="Home" class="h-6 w-6 group-hover:hidden transition duration-300 transform" />
+        <img src="assets/home white.png" alt="Home"
+          class="h-6 w-6 hidden group-hover:block transition duration-300 transform" />
+        <span class="text-red-600 group-hover:text-red-800">Home</span>
+      </button>
+      <button
+        class="group flex flex-col items-center text-xs transform transition-transform duration-300 hover:scale-110">
+        <img src="assets/search red.png" alt="Search" class="h-6 w-6 group-hover:hidden transition duration-300 transform" />
+        <img src="assets/search white.png" alt="Search"
+          class="h-6 w-6 hidden group-hover:block transition duration-300 transform" />
+        <span class="text-red-600 group-hover:text-red-800">Search</span>
+      </button>
+      <button
+        class="group flex flex-col items-center text-xs transform transition-transform duration-300 hover:scale-110">
+        <img src="assets/cart red.png" alt="Cart" class="h-6 w-6 group-hover:hidden transition duration-300 transform" />
+        <img src="assets/cart white.png" alt="Cart"
+          class="h-6 w-6 hidden group-hover:block transition duration-300 transform" />
+        <span class="text-red-600 group-hover:text-red-800">Cart</span>
+      </button>
+      <button
+        class="group flex flex-col items-center text-xs transform transition-transform duration-300 hover:scale-110">
+        <img src="assets/question red.png" alt="Help" class="h-6 w-6 group-hover:hidden transition duration-300 transform" />
+        <img src="assets/question white.png" alt="Help"
+          class="h-6 w-6 hidden group-hover:block transition duration-300 transform" />
+        <span class="text-red-600 group-hover:text-red-800">Help</span>
+      </button>
+      <button
+        class="group flex flex-col items-center text-xs transform transition-transform duration-300 hover:scale-110">
+        <img src="assets/settings red.png" alt="Settings" class="h-6 w-6 group-hover:hidden transition duration-300 transform" />
+        <img src="assets/settings white.png" alt="Settings"
+          class="h-6 w-6 hidden group-hover:block transition duration-300 transform" />
+        <span class="text-red-600 group-hover:text-red-800">Settings</span>
+      </button>
+    </div>
+  </div>
+
+</div>

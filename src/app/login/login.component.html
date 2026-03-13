@@ -1,0 +1,47 @@
+<!-- Navbar -->
+<nav class="flex justify-between items-center w-full px-6 py-4">
+  <!-- Logo -->
+  <img
+    src="assets/grabandgo-logo.png"
+    alt="Grab&Go"
+    class="h-20 w-auto"
+  />
+
+  <!-- Google Login Button -->
+  <button
+    (click)="redirectToSignIn()"
+    class="flex items-center gap-2 border border-red-500 text-red-600 rounded-full px-6 py-2 hover:bg-red-100 text-base font-medium transition"
+  >
+    <img
+      src="https://www.svgrepo.com/show/475656/google-color.svg"
+      alt="Google"
+      class="h-5 w-5"
+    />
+    Login with Google
+  </button>
+</nav>
+
+<!-- Main Section -->
+<main
+  class="flex flex-col-reverse md:flex-row items-center justify-between max-w-7xl mx-auto px-4 md:px-8 min-h-[70vh] mt-4"
+>
+  <!-- Text Section -->
+  <div class="w-full md:w-1/2 text-left space-y-6 mt-4">
+    <h1 class="text-4xl md:text-5xl font-extrabold text-red-700 leading-snug">
+      Grab What You Need, On the Go!
+    </h1>
+    <p class="text-lg md:text-xl text-red-600 font-medium">
+      Welcome to your campus vending hub—made <br class="hidden md:inline" />
+      exclusively for Kristu Jayanti students.
+    </p>
+  </div>
+
+  <!-- Image Section -->
+  <div class="w-full md:w-1/2 flex justify-end mb-8 md:mb-0">
+    <img
+      src="assets/vending-queue.png"
+      alt="Vending Machine"
+      class="w-full max-w-xl"
+    />
+  </div>
+</main>
